@@ -17,10 +17,10 @@
         android:clickable="true"
         android:focusable="true"
         android:longClickable="true"
+        bind:visibility="@{title.visible}"
         card_view:cardCornerRadius="3dp"
         card_view:cardMaxElevation="1px"
-        card_view:cardUseCompatPadding="true"
-        bind:visibility="@{title.visible}" >
+        card_view:cardUseCompatPadding="true">
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -52,6 +52,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="30dp"
                     android:layout_marginEnd="5dp"
+                    android:layout_marginRight="5dp"
                     android:gravity="start|center"
                     android:textSize="13sp"
                     bind:current="@{title.current}" />
