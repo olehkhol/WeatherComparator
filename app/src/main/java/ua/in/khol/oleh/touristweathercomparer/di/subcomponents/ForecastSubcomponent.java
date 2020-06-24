@@ -5,7 +5,7 @@ import dagger.android.AndroidInjector;
 import ua.in.khol.oleh.touristweathercomparer.views.ForecastView;
 
 @Subcomponent
-public interface ForecastViewSubcomponent extends AndroidInjector<ForecastView> {
+public interface ForecastSubcomponent extends AndroidInjector<ForecastView> {
 
     @Subcomponent.Factory
     interface Factory extends AndroidInjector.Factory<ForecastView> {
