@@ -20,13 +20,13 @@
 
     <string-array name="speed_values">
         <item>m/s</item>
-        <item>mi/h</item>
+        <item>mph</item>
         <item>km/h</item>
     </string-array>
 
     <string-array name="pressure">
         <item>Millimetro di mercurio</item>
-        <item>Hectopascal</item>
+        <item>Ettopascal</item>
         <item>Millibar</item>
     </string-array>
 
@@ -38,13 +38,13 @@
     
     <string-array name="directions">
         <item>Nord</item>
-        <item>Nord-est</item>
+        <item>Nord-Est</item>
         <item>Est</item>
-        <item>Sud-est</item>
+        <item>Sud-Est</item>
         <item>Sud</item>
-        <item>Sud-ovest</item>
+        <item>Sud-Ovest</item>
         <item>Ovest</item>
-        <item>Nord-ovest</item>
+        <item>Nord-Ovest</item>
     </string-array>
 
 </resources>
